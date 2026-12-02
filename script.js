@@ -40,5 +40,5 @@ document.querySelector('#booking-form').addEventListener('submit', (event) => {
   const message = `Olá! Meu nome é ${formData.get('name')}. Gostaria de agendar ${formData.get('service')} para ${date}. Meu WhatsApp é ${formData.get('phone')}.`;
   const status = document.querySelector('#form-message');
   status.textContent = 'Abrindo o WhatsApp para você confirmar seu horário…';
-  window.open(`https://wa.me/5511999999999?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+  window.open(`https://wa.me/5541988837400text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 });
