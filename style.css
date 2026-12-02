@@ -75,18 +75,8 @@ select {
         gap: 12px
     }
 
-    .brand-mark {
-        font-family: var(--serif);
-        font-size: 25px;
-        letter-spacing: -2px;
-        color: var(--gold);
-        line-height: 60%
-    }
-
-    .brand-mark span {
-        font-size: 35px; /* ajuste no nome */
-        margin: 0 2px
-    }
+    
+    
 
     .brand-name {
         font-size: 25px;
